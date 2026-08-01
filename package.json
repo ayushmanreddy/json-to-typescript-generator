@@ -1,8 +1,28 @@
 {
   "name": "json-to-typescript-generator",
-  "version": "0.1.0",
-  "private": true,
+  "version": "1.0.0",
+  "description": "A lightweight CLI tool to generate TypeScript interfaces from JSON.",
+  "keywords": [
+    "json",
+    "typescript",
+    "cli",
+    "generator",
+    "interface",
+    "node",
+    "typescript-generator"
+  ],
+  "homepage": "https://github.com/ayushmanreddy/json-to-typescript-generator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayushmanreddy/json-to-typescript-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ayushmanreddy/json-to-typescript-generator/issues"
+  },
+  "license": "MIT",
+  "author": "Aayushman Reddy",
   "type": "module",
+  "private": true,
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "node --test dist/**/*.test.js",
@@ -10,6 +30,6 @@
   },
   "devDependencies": {
     "@types/node": "^22.10.5",
-    "typescript": "^5.7.2"
+    "typescript": "^5.9.3"
   }
 }
